@@ -32,7 +32,8 @@ Upstream: https://github.com/xiph/rnnoise
 Bundled under `Project Files/lib/NR_Algorithms_x64/src/rnnoise/`
 
 ### libspecbleach — Luciano Dato
-Spectral noise reduction library. License: **LGPL v3+**.
+Spectral noise reduction library (`specbleach.dll`). License: **LGPL 2.1**
+(see `Project Files/lib/NR_Algorithms_x64/src/libspecbleach/LICENSE`).
 Upstream: https://github.com/lucianodato/libspecbleach
 Bundled under `Project Files/lib/NR_Algorithms_x64/src/libspecbleach/`
 
@@ -45,6 +46,9 @@ Bundled under `Project Files/lib/fftw_x64/`
 Cross-platform audio I/O library. License: **MIT**.
 Upstream: http://www.portaudio.com/
 Bundled under `Project Files/lib/portaudio-19.7.0/`
+`PA19.dll` is built with ASIO support on 64-bit Windows, so it also contains
+code compiled from the Steinberg ASIO SDK (not redistributed in this
+repository; see `Project Files/Source/cmASIO/ASIO-SDK-README.md`).
 
 ---
 
@@ -62,8 +66,11 @@ licence terms (see `Project Files/Source/cmASIO/ASIO-SDK-README.md`).
 ASIO is a trademark and software of Steinberg Media Technologies GmbH.
 
 ### FTD2XX.NET — FTDI Ltd. wrapper
-USB-serial bridge wrapper. License: **permissive, redistributable with
-accompanying application** (see `packages/FTD2XX.Net.1.2.1/License.txt`).
+USB-serial bridge wrapper (`FTDI2XX.dll`). License: **FTDI licence** — may be
+used only with products based on FTDI parts and redistributed with its licence
+information unmodified (see
+`Project Files/Source/packages/FTD2XX.Net.1.2.1/License.txt`). Inherited from
+Thetis.
 
 ---
 
@@ -80,7 +87,8 @@ Upstream: http://sharpdx.org/
 Upstream: https://github.com/mono/SkiaSharp
 
 ### Svg — SVG.NET contributors
-SVG rendering library. License: **MIT**.
+SVG rendering library (`Svg.dll`, SVG.NET 3.4.7). License: **Microsoft Public
+License (MS-PL)** (see the package's nuspec).
 Upstream: https://github.com/svg-net/SVG
 
 ---
@@ -115,8 +123,10 @@ Upstream: https://github.com/dotnet/reactive
 Windows Firewall rule management. License: **MIT**.
 Upstream: https://github.com/falahati/WindowsFirewallHelper
 
-### RawInput — upstream Thetis / PowerSDR contributors
-Low-level Windows Raw Input wrapper. License: **GPL v2+** (inherited).
+### RawInput — Emma Burrows, Steve Messer (CodeProject), via Thetis
+Low-level Windows Raw Input wrapper (`RawInput.dll`). License: **GNU LGPL v3**
+(see the header of `Project Files/Source/RawInput/RawInput.cs`). Inherited from
+Thetis.
 
 ### Microsoft .NET Framework BCL packages
 Various `Microsoft.*` and `System.*` packages from NuGet: **MIT** unless
@@ -149,3 +159,41 @@ or any of the trademark holders above.
 
 Anything missing or incorrectly attributed? Open an issue at
 https://github.com/kk68/ArtemisSDR/issues — corrections welcome.
+
+---
+
+## Additional components shipped in the installer
+
+### Midi2Cat — Andrew Mansfield (M0YGG), via Thetis
+MIDI-to-CAT controller support (`Midi2Cat.dll`). License: **GPL v2+** (header of
+`Project Files/Source/Midi2Cat/Midi2Cat.Data/Database.cs`). The bundled Midi2Cat
+PDF guides come from upstream Thetis; their licence is not stated.
+
+### Roslyn (Microsoft.CodeAnalysis*) — Microsoft / .NET Foundation
+License: **MIT**, with Microsoft's third-party notices in the NuGet packages.
+
+### System.Interactive.Async / System.Linq.Async — .NET Foundation
+License: **MIT**.
+
+### RNNoise model weights
+`rnnoise_weights_small.bin` and `rnnoise_weights_large.bin` belong to RNNoise.
+License: **BSD 3-Clause**, as for RNNoise above.
+
+### SkiaSharp native components
+`libSkiaSharp.dll` contains Skia and other third-party libraries (including
+libjpeg-turbo, which requires the acknowledgement "This software is based in part
+on the work of the Independent JPEG Group"). See
+`Project Files/Source/packages/SkiaSharp.NativeAssets.Win32.3.119.2/THIRD-PARTY-NOTICES.txt`.
+
+### Microsoft Visual C++ runtime
+Installed through Microsoft's VC++ redistributable merge module under Microsoft's
+redistribution terms.
+
+### Default skin (OE3IDE "TheBlue") — OE3IDE
+`default-skin.zip`, inherited from Thetis. **Licence not stated**; permission to
+redistribute is being confirmed.
+
+### Thetis documentation PDFs — Thetis contributors
+`Thetis manual.pdf`, `Thetis-CAT-Command-Reference-Guide-V3.pdf`, `PureSignal.pdf`,
+`cmASIO Guide.pdf`, `APFtypes.pdf`, `Thetis Network Settings_0.2.pdf`, inherited
+from Thetis. **Licence not stated**; permission is being confirmed.

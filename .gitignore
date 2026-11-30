@@ -421,3 +421,4 @@ secrets.json
 appsettings.Development.json
 # Steinberg ASIO SDK: download from Steinberg, never commit
 Project Files/Source/cmASIO/asiosdk_*/
+Project Files/lib/portaudio-19.7.0/src/hostapi/asio/ASIOSDK/

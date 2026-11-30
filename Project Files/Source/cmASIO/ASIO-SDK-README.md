@@ -15,5 +15,12 @@ To build cmASIO:
    The folder name is kept for the project file; a newer SDK release with
    the same layout can be extracted under that name.
 
-The folder is listed in `.gitignore` so the SDK is never committed.
+PortAudio (`PA19.dll`, 64-bit builds use ASIO) needs the same SDK files in a
+second place. Extract the SDK again so that these exist:
+
+- `Project Files\lib\portaudio-19.7.0\src\hostapi\asio\ASIOSDK\common`
+- `Project Files\lib\portaudio-19.7.0\src\hostapi\asio\ASIOSDK\host`
+- `Project Files\lib\portaudio-19.7.0\src\hostapi\asio\ASIOSDK\host\pc`
+
+Both folders are listed in `.gitignore` so the SDK is never committed.
 ASIO is a trademark and software of Steinberg Media Technologies GmbH.
