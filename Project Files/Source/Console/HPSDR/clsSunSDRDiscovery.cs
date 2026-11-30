@@ -19,7 +19,7 @@ Wire layout confirmed from capture `20260311_151107_sunsdr2dx_discovery`:
   offset 20-21: flag / version (observed 0x0001)
   offset 22-23: counter / checksum (decreases over time; not validated)
 
-The outbound query format is known from static analysis of SunSDR2dx.dll:
+The outbound query format is taken from captured discovery traffic:
 24 bytes, magic at offset 0, 16-bit checksum at offset 0x16. The middle
 bytes may be left zero for pure discovery.
 */

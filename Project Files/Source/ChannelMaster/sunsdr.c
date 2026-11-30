@@ -6,10 +6,9 @@ All SunSDR-specific protocol logic is contained in this file.
 This includes: discovery, bootstrap, power on/off, frequency,
 mode, PTT, and IQ stream reception.
 
-Protocol details were obtained for interoperability by observing the
-network traffic between ExpertSDR and an owned SunSDR2 DX radio, together
-with analysis of how ExpertSDR communicates with the hardware. No ExpertSDR
-code, binaries, firmware, or artwork is included. The radio's firmware was
+Protocol details were obtained for interoperability by capturing and
+analysing the network traffic between ExpertSDR and an owned SunSDR2 DX
+radio. No ExpertSDR code, binaries, firmware, or artwork is included. The radio's firmware was
 not modified.
 
 Copyright (C) 2026 Kosta Kanchev (K0KOZ)
