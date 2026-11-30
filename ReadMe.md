@@ -249,7 +249,7 @@ When **VAC + ASIO is the right choice instead:** if you need VAC to feed digital
 
 This project is **not affiliated with, endorsed by, sponsored by, or otherwise connected to Expert Electronics.** "SunSDR", "SunSDR2 DX", "SunSDR2 PRO", and "ExpertSDR" are trademarks of their respective owners; they appear in this project only to identify the hardware this software is compatible with.
 
-The implementation is the product of independent, black-box reverse engineering — passive observation of UDP traffic between a genuine ExpertSDR instance and a lawfully-owned SunSDR2 DX radio. **No ExpertSDR code, binaries, firmware, artwork, or other Expert Electronics intellectual property is used.** The radio's firmware is not modified in any way; this is purely a host-side client that speaks the same wire protocol ExpertSDR does. Protocol-compatibility reverse engineering for interoperability is a well-established practice in open-source software (Samba, WINE, ReactOS) and is specifically recognized under 17 U.S.C. § 1201(f).
+The SunSDR2 support was developed for interoperability by observing the network traffic between ExpertSDR and the author's own, lawfully-owned SunSDR2 radio, together with analysis of how ExpertSDR communicates with the hardware. **No ExpertSDR source code, binaries, firmware, artwork or other Expert Electronics assets are included in or distributed with ArtemisSDR.** The radio's firmware is not modified in any way; this is purely a host-side client that speaks the same wire protocol ExpertSDR does. Protocol-compatibility reverse engineering for interoperability is a well-established practice in open-source software (Samba, WINE, ReactOS) and is specifically recognized under 17 U.S.C. § 1201(f).
 
 ArtemisSDR is **not affiliated with, endorsed by, or otherwise connected to NASA or the Artemis program.** The Artemis II reference is a personal dedication by the author honoring the mission; no NASA affiliation is implied or claimed.
 
@@ -419,6 +419,7 @@ A pre-built Windows MSI installer is available on the [Releases page](https://gi
 **Steps**
 
 1. Clone this repository.
+1. Download the Steinberg ASIO SDK from Steinberg (it is not redistributed in this repository) and extract it as described in `Project Files/Source/cmASIO/ASIO-SDK-README.md`.
 2. Open `Project Files/Source/ArtemisSDR.sln`.
 3. Configuration: **Debug | x64** (Release | x64 also builds).
 4. Build → Rebuild Solution.
@@ -426,7 +427,7 @@ A pre-built Windows MSI installer is available on the [Releases page](https://gi
 
 ## For contributors
 
-Protocol implementation lives in `Project Files/Source/ChannelMaster/sunsdr.c` and `sunsdr.h`. These are original work authored for ArtemisSDR via black-box reverse engineering — no external source code referenced.
+Protocol implementation lives in `Project Files/Source/ChannelMaster/sunsdr.c` and `sunsdr.h`. These are original work authored for ArtemisSDR, developed for interoperability as described in the Disclaimer; they contain no ExpertSDR code.
 
 Deeper architecture notes, opcode tables, TX power-calibration design, VAC underflow root-cause analysis, and the file-by-file changelog are in **[TECHNICAL.md](TECHNICAL.md)**.
 
@@ -438,7 +439,7 @@ Contributions welcome: bug fixes, per-band calibration data, UI polish, completi
 
 This fork inherits the **GNU General Public License, version 2** from upstream Thetis. See [LICENSE](LICENSE) for full terms. All source code must remain under GPL v2; any redistributed modifications must also be under GPL v2 and must provide full source.
 
-The SunSDR native protocol implementation (`sunsdr.c`, `sunsdr.h`) is original work and is licensed the same way. It is derived from independent black-box reverse engineering of lawfully-owned hardware — no Expert Electronics code, binaries, firmware, or other intellectual property was used.
+The SunSDR native protocol implementation (`sunsdr.c`, `sunsdr.h`) is original work and is licensed the same way. It is the author's own work, developed for interoperability as described in the Disclaimer, and contains no Expert Electronics code, binaries, firmware or other assets.
 
 **Dual-licensing statements** — both present in the repo:
 

@@ -419,3 +419,5 @@ sunsdr_debug.log
 .envrc
 secrets.json
 appsettings.Development.json
+# Steinberg ASIO SDK: download from Steinberg, never commit
+Project Files/Source/cmASIO/asiosdk_*/

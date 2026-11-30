@@ -56,6 +56,10 @@ Upstream: https://github.com/naudio/NAudio
 
 ### cmASIO — BV4 / upstream Thetis contributors
 ASIO host bridge for ChannelMaster. License: **GPL v2+** (inherited).
+It is built against the Steinberg ASIO SDK, which is **not** redistributed in
+this repository; builders download it from Steinberg under Steinberg's own
+licence terms (see `Project Files/Source/cmASIO/ASIO-SDK-README.md`).
+ASIO is a trademark and software of Steinberg Media Technologies GmbH.
 
 ### FTD2XX.NET — FTDI Ltd. wrapper
 USB-serial bridge wrapper. License: **permissive, redistributable with
